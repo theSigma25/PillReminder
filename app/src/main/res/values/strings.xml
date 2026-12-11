@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Pill Reminder</string>
+    <string name="title_main">Трекер лекарств</string>
+    <string name="btn_schedule">Расписание</string>
+    <string name="btn_stats">Статистика</string>
+
+    <string name="title_schedule">📅 Мое расписание</string>
+    <string name="monday">Понедельник</string>
+    <string name="tuesday">Вторник</string>
+    <string name="wednesday">Среда</string>
+    <string name="thursday">Четверг</string>
+    <string name="friday">Пятница</string>
+    <string name="saturday">Суббота</string>
+    <string name="sunday">Воскресенье</string>
+
+    <string name="dialog_add_title">Добавить лекарство</string>
+    <string name="dialog_edit_title">Редактировать лекарство</string>
+    <string name="hint_name">Название</string>
+    <string name="btn_select_time">Выбрать время</string>
+    <string name="label_time">Время: %1$s</string>
+    <string name="btn_add_photo">Добавить фото</string>
+    <string name="btn_change_photo">Изменить фото</string>
+    <string name="btn_add">Добавить</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_delete">Удалить</string>
+
+    <string name="msg_updated">Обновлено</string>
+    <string name="dialog_delete_title">Удалить лекарство?</string>
+    <string name="dialog_delete_msg">Вы уверены, что хотите удалить %1$s?</string>
+    <string name="msg_permission_denied">Разрешение отклонено</string>
+    <string name="msg_reminder_set">Напоминание установлено!</string>
+    <string name="msg_reminder_set_inexact">Напоминание установлено (неточное)</string>
+
+    <string name="notif_title_single">Пора принять лекарство!</string>
+    <string name="notif_title_multiple">Пора принять лекарства!</string>
+    <string name="btn_taken">Принято</string>
+    <string name="btn_skip">Пропустить</string>
+
+    <string name="stats_title">Статистика</string>
+    <string name="stats_motivation">Продолжайте в том же духе!</string>
+    <string name="stats_week_label">за неделю</string>
+
+    <plurals name="streak_days">
+        <item quantity="one">%d день подряд</item>
+        <item quantity="few">%d дня подряд</item>
+        <item quantity="many">%d дней подряд</item>
+        <item quantity="other">%d дней подряд</item>
+    </plurals>
+</resources>
